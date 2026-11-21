@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "playwright.config.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node \"All the tests/Run_Complete_Suite.js\""
   },
   "author": "",
   "license": "ISC",
