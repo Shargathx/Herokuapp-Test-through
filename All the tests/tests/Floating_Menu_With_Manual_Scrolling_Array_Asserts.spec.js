@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Floating Menu (With Manual Scrolling + Array Asserts)", async ({ page }) => {
-        test.setTimeout(15000);
         // This test scrolls down with the mouse wheel in several steps and asserts after every step that the page has really moved
         // and that all the elements of the floating menu are still on the screen
 

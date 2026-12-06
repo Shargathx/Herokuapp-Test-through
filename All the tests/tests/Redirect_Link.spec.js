@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Redirect Link", async ({ page }) => {
-        test.setTimeout(20000);   // (the site is sometimes slow, so the default 8 seconds is too tight)
 
         // This test clicks the "here" link on the Redirection page and asserts the redirect itself:
         // the first answer is a 302 that points to the Status Codes page, and that is where the browser ends up.

@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Broken Images - Response Code", async ({ page }) => {
-        test.setTimeout(15000);
 
         // Test scans the three images inside #content (the GitHub ribbon is outside of it, so it is skipped automatically)
         // and checks that each one returns exactly the status code it is supposed to: two broken images (404) and one working image (200)

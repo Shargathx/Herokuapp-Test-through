@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Geolocation", async ({ page, context }) => {
-        test.setTimeout(20000);
 
         // An automated browser can't get a real location, so the test gives the browser a fake one and asserts that the page shows exactly that.
         // (The old version also opened Google Maps and clicked through its cookie consent screen. That is a third-party page that can change

@@ -10,7 +10,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
 
         // Test logs in with a valid user, logs out again, and then tries to log in with a wrong password and a wrong username
 
-        test.setTimeout(20000);   // four logins in a row, so the default 8 seconds is too tight when the site or computer is busy
 
         const username = "tomsmith";
         const password = "SuperSecretPassword!";

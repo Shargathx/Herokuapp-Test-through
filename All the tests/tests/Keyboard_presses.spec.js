@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Keyboard presses", async ({ page }) => {
-        test.setTimeout(15000);
 
         // This test presses some single keys, then types a sentence into the input box and finally presses Enter.
         // The page shows the NAME of the pressed key in capital letters ("You entered: A", "You entered: SPACE" etc.),

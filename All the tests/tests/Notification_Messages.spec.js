@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Notification Messages", async ({ page }) => {
-        test.setTimeout(30000);
 
         // This test navigates to the Notifications page and clicks "Click here" to load a new message.
         // The message is random: it is either "Action successful" or "Action unsuccesful, please try again" (the typo is the site's own).

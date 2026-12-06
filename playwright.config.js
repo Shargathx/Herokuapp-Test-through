@@ -3,7 +3,8 @@ const { TIMEOUT } = require("dns");
 
 const config = {
     retries: 0,
-    timeout: 8000,
+    timeout: 30000,
+    reporter: [["list"], ["html", { open: "on-failure" }]],   // terminal output + HTML report (npx playwright show-report)
     //reporter: "./reporter.js",
 
     use: {

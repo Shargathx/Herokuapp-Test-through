@@ -14,7 +14,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
 
         // This test has a longer timeout
         // Running this test with multiple workers on a low timeout will most likely make it fail
-        test.setTimeout(20000);
 
         await page.getByRole("link", { name: "Disappearing Elements" }).click();
 

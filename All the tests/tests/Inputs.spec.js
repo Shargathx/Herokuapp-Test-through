@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Inputs", async ({ page }) => {
-        test.setTimeout(15000);
 
         // This test will navigate to Inputs page, inserts a base value and then uses keyboard arrows to change said value to 25 and back to 0
         // (and one step further down to -1, since a number field accepts negative numbers)

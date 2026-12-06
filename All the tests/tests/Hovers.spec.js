@@ -11,7 +11,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
         // This test will hover over each of the three avatars, asserts the name that appears, clicks "View profile" to see the profile
         // (the profile pages don't exist, so the site answers with "Not Found"), navigates back and repeats it for the next avatar
 
-        test.setTimeout(15000);
 
         await page.getByRole("link", { name: "Hovers" }).click();
         await expect(page.locator("#content")).toBeVisible();

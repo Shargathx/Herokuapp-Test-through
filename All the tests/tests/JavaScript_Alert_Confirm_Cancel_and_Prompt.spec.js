@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("JavaScript Alert, Confirm/Cancel and Prompt", async ({ page }) => {
-        test.setTimeout(15000);
 
         // This test runs through all the js element buttons (Alert, Confirm, Prompt), answers each dialog in different ways
         // and asserts both the dialog itself (type + message) and the result text the page shows afterwards

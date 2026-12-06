@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Infinite Scroll (Looping With Mouse Wheel)", async ({ page }) => {
-        test.setTimeout(25000);
 
         // Test scrolls down using mouse.wheel() and asserts that every scroll loads new content (the page is "infinite",
         // so the footer keeps being pushed further down and the page keeps growing)

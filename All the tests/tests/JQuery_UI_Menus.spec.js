@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("JQuery UI Menus", async ({ page }) => {
-        test.setTimeout(15000);
 
         // The test runs through some menu items, downloads a .pdf file and navigates back to the main menu, asserting visibility and functionality along the way
 

@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Redirect Link (Looping)", async ({ page }) => {
-        test.setTimeout(20000);   // visits 4 pages in a row (and the site is sometimes slow), so the default 8 seconds is too tight
 
         // This test goes through the redirect to the Status Codes page and then opens each status code page in a loop.
         // For every one of them it asserts the real HTTP status of the response, the URL and the text of the page.

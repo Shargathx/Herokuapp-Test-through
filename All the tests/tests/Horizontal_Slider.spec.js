@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Horizontal Slider", async ({ page }) => {
-        test.setTimeout(15000);
 
         // The slider goes from 0 to 5 in steps of 0.5 and the page shows its current value next to it.
         // This test checks the starting position, moves the slider to every possible value and then uses the keyboard arrows.

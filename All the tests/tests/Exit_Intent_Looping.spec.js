@@ -7,7 +7,6 @@ test.describe.parallel("Herokuapp Complete Test-through (with beforeEach)", () =
     });
 
     test("Exit Intent Looping", async ({ page }) => {
-        test.setTimeout(20000);
 
         // The Exit Intent popup is shown on EVERY visit of the page (it comes back even after it has been closed once).
         // The test triggers the popup, closes it and reloads, and asserts the popup on every round.
